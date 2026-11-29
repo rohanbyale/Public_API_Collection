@@ -159,6 +159,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Mockaroo | Realistic mock data generator | Key | Yes | https://www.mockaroo.com/ |
 | QR Code Generator (goQR) | Generate QR codes on the fly | No | Yes | https://goqr.me/api/ |
 | CurlShot | Screenshot or PDF of any URL or HTML via one GET request | Key | Yes | https://curlshot.com/docs |
+| Melega Space Public Read API | Public beta catalogue and component status for Melega Space | No | Yes | https://melega.space/developers |
 
 ## E-commerce
 
