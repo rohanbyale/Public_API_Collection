@@ -264,6 +264,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | AgentSEO | SEO API for keyword/SERP research, rank tracking and AEO; 100 one-time credits | Key | Yes | https://www.agentseo.dev/docs |
 | DeepAI | Image recognition, NLP, and generation | Key | Yes | https://deepai.org/apis |
 | OCR.space | Free optical character recognition | Key (free) | Yes | https://ocr.space/ocrapi |
+| Revenue Scout MCP | Read saved social leads via MCP (2,000 one-time credits on Free) | Key | Yes | https://revenuescout.ai/product/agents |
 | This Person Does Not Exist | AI-generated human face images | No | Yes | https://thispersondoesnotexist.com/ |
 
 ## Music
