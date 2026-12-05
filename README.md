@@ -264,6 +264,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Hugging Face Inference API | Run inference on thousands of ML models | Key | Yes | https://huggingface.co/docs/api-inference/ |
 | AgentSEO | SEO API for keyword/SERP research, rank tracking and AEO; 100 one-time credits | Key | Yes | https://www.agentseo.dev/docs |
 | DeepAI | Image recognition, NLP, and generation | Key | Yes | https://deepai.org/apis |
+| Free LLM API Hub | Free tiers and trial credits of LLM API providers, dated and sourced | No | Yes | https://freellmapihub.com/api/ |
 | OCR.space | Free optical character recognition | Key (free) | Yes | https://ocr.space/ocrapi |
 | Revenue Scout MCP | Read saved social leads via MCP (2,000 one-time credits on Free) | Key | Yes | https://revenuescout.ai/product/agents |
 | This Person Does Not Exist | AI-generated human face images | No | Yes | https://thispersondoesnotexist.com/ |
