@@ -152,6 +152,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| GimmeProxy | Find one recently checked public proxy by country and protocol | No | Yes | https://gimmeproxy.com/docs |
 | HTTPBin | Test HTTP requests and responses | No | Yes | https://httpbin.org/ |
 | Mocky | Generate custom mock HTTP responses | No | Yes | https://designer.mocky.io/ |
 | ReqRes | Hosted REST API for testing front-ends | No | Yes | https://reqres.in/ |
@@ -221,6 +222,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| G Maps Crawl Search API | Search public Google Maps business listings by keyword and location | Key | Yes | https://gmapscrawl.com/google-maps-scraper-api |
 | OpenStreetMap Nominatim | Geocoding and reverse geocoding | No | Yes | https://nominatim.org/release-docs/latest/api/Overview/ |
 | OpenCage | Forward and reverse geocoding | Key | Yes | https://opencagedata.com/api |
 | IP-API | Geolocate IP addresses | No | Yes | https://ip-api.com/ |
@@ -264,7 +266,11 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Hugging Face Inference API | Run inference on thousands of ML models | Key | Yes | https://huggingface.co/docs/api-inference/ |
 | AgentSEO | SEO API for keyword/SERP research, rank tracking and AEO; 100 one-time credits | Key | Yes | https://www.agentseo.dev/docs |
 | DeepAI | Image recognition, NLP, and generation | Key | Yes | https://deepai.org/apis |
+
 | Giky Model Catalog | Availability, inputs and published USD prices for image and video models | No | Yes | https://gikyapi.com/docs/#section-3 |
+=======
+| Free LLM API Hub | Free tiers and trial credits of LLM API providers, dated and sourced | No | Yes | https://freellmapihub.com/api/ |
+
 | OCR.space | Free optical character recognition | Key (free) | Yes | https://ocr.space/ocrapi |
 | Revenue Scout MCP | Read saved social leads via MCP (2,000 one-time credits on Free) | Key | Yes | https://revenuescout.ai/product/agents |
 | This Person Does Not Exist | AI-generated human face images | No | Yes | https://thispersondoesnotexist.com/ |
