@@ -152,6 +152,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| GimmeProxy | Find one recently checked public proxy by country and protocol | No | Yes | https://gimmeproxy.com/docs |
 | HTTPBin | Test HTTP requests and responses | No | Yes | https://httpbin.org/ |
 | Mocky | Generate custom mock HTTP responses | No | Yes | https://designer.mocky.io/ |
 | ReqRes | Hosted REST API for testing front-ends | No | Yes | https://reqres.in/ |
