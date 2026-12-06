@@ -221,6 +221,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| G Maps Crawl Search API | Search public Google Maps business listings by keyword and location | Key | Yes | https://gmapscrawl.com/google-maps-scraper-api |
 | OpenStreetMap Nominatim | Geocoding and reverse geocoding | No | Yes | https://nominatim.org/release-docs/latest/api/Overview/ |
 | OpenCage | Forward and reverse geocoding | Key | Yes | https://opencagedata.com/api |
 | IP-API | Geolocate IP addresses | No | Yes | https://ip-api.com/ |
