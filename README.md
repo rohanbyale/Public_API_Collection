@@ -217,6 +217,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Chess.com | Player profiles, games, and stats | No | Yes | https://www.chess.com/news/view/published-data-api |
 | Steam Web API | Steam game and player data | Key | Yes | https://steamcommunity.com/dev |
 | Open Trivia Database | Trivia questions for quiz games | No | Yes | https://opentdb.com/ |
+| TypeMatchup | Search Pokémon and compute single- and dual-type damage multipliers | No | Yes | https://www.typematchup.org/openapi.json |
 
 ## Geocoding & Maps
 
