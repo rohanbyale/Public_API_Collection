@@ -138,6 +138,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Open Exchange Rates | Real-time exchange rates | Key | Yes | https://openexchangerates.org/ |
 | CurrencyAPI | Exchange rates for 150+ currencies | Key | Yes | https://currencyapi.com/ |
 | [SiftingIO](https://sifting.io/product/forex) | Real-time forex and crypto prices, historical OHLCV and live WebSocket data | Key | Yes | https://sifting.io/docs |
+| AllRatesToday | Real-time rates for 160+ currencies and official central bank rates | Key | Yes | https://allratestoday.com/docs/ |
 
 ## Data Validation
 
