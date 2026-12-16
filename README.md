@@ -365,6 +365,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Transitland | Public transit schedules and routes | Key | Yes | https://www.transit.land/documentation |
 | Aviationstack | Flight schedules and tracking | Key | Yes | https://aviationstack.com/ |
 | Bay Area Rapid Transit (BART) | Real-time BART train data | Key (free) | Yes | https://api.bart.gov/docs/overview/index.aspx |
+| Google Flights API | Unofficial Google Flights fares and itineraries as JSON; Apify free plan, no card | Key | Yes | https://apify.com/johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search |
 
 ## Weather
 
