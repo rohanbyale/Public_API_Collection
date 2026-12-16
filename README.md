@@ -390,3 +390,14 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+## GrexLabs
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint.
+
+**Free Tier:** Unlimited | **21 free models** | No API key | No credit card
