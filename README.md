@@ -346,6 +346,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Reddit API | Posts, comments, and subreddit data | OAuth | Yes | https://www.reddit.com/dev/api/ |
 | Twitch API | Streams, games, and channel data | OAuth | Yes | https://dev.twitch.tv/docs/api/ |
 | Discord API | Bots, servers, and messaging | OAuth/Key | Yes | https://discord.com/developers/docs/intro |
+| Left Unsaid Site Information | Returns the app's public description and navigation links | No | Yes | [OpenAPI docs](https://leftunsaid.app/openapi.json) · [Website](https://leftunsaid.app/) |
 | Telegram Bot API | Build bots for Telegram | Key | Yes | https://core.telegram.org/bots/api |
 
 ## Sports
