@@ -357,6 +357,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Ball Don't Lie | NBA stats and player data | No | Yes | https://www.balldontlie.io/ |
 | API-Football | Football/soccer leagues, fixtures, and stats | Key | Yes | https://www.api-football.com/ |
 | Football-Data.org | European football competitions data | Key (free tier) | Yes | https://www.football-data.org/ |
+| ParlayAPI | Sportsbook odds and player props with a public NBA moneyline sample | Key (free tier) | Yes | https://parlay-api.com/docs |
 
 ## Transportation
 
