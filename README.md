@@ -253,6 +253,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
 | disease.sh | COVID-19 statistics by country | No | Yes | https://disease.sh/ |
+| Health Vietnam | OpenAPI 3.1 medical search, knowledge graph & 37 clinical calculators | No | Yes | https://healthvietnam.com/en/ai-agent |
 | OpenFDA | US FDA drug, device, and food data | No | Yes | https://open.fda.gov/apis/ |
 | Nutritionix | Nutrition data for foods and restaurants | Key | Yes | https://www.nutritionix.com/business/api |
 | USDA FoodData Central | US food composition data | Key | Yes | https://fdc.nal.usda.gov/api-guide.html |
