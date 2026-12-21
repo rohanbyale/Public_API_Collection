@@ -294,6 +294,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 
 | API | Description | Auth | HTTPS | Link |
 |---|---|---|---|---|
+| B2B Influencers | Search newsletters and podcasts by topic or sponsor | No | Yes | https://b2binfluencer.marketing/for-agents/ |
 | NewsAPI | Headlines and articles from global sources | Key | Yes | https://newsapi.org/ |
 | GNews | Search news articles by keyword | Key | Yes | https://gnews.io/ |
 | The Guardian | Articles from The Guardian | Key | Yes | https://open-platform.theguardian.com/ |
