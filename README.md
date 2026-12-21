@@ -267,6 +267,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | The Muse | Job listings and company profiles | No | Yes | https://www.themuse.com/developers/api/v2 |
 | USAJOBS | US federal government job listings | Key | Yes | https://developer.usajobs.gov/ |
 | Google Jobs API | Unofficial Google Jobs listings as JSON; Apify free plan, no card | Key | Yes | https://apify.com/johnvc/Google-Jobs-Scraper |
+| Jobicy | Remote job listings with salary ranges, no key required | No | Yes | https://jobicy.com/jobs-rss-feed |
 
 ## Machine Learning & AI
 
