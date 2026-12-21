@@ -303,6 +303,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | The Guardian | Articles from The Guardian | Key | Yes | https://open-platform.theguardian.com/ |
 | New York Times | Articles, books, and movie reviews | Key | Yes | https://developer.nytimes.com/ |
 | Currents API | Latest news from around the world | Key | Yes | https://currentsapi.services/en |
+| ScrapingRabbit YouTube Transcript API | YouTube video transcripts with timestamps as JSON; 1,000 free credits | Key | Yes | https://scrapingrabbit.com/apis/youtube-transcript |
 
 ## Open Source & Dev Tools
 
