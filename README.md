@@ -128,6 +128,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | CoinCap | Real-time pricing and market data | No | Yes | https://docs.coincap.io/ |
 | Binance | Crypto exchange market data | No | Yes | https://github.com/binance/binance-spot-api-docs |
 | Bitpont Public Market Data | Market data for GMX, Hyperliquid, Morpho and Pendle | No | Yes | https://www.bitpont.com/developers/free-access/ |
+| BTCMox Public Research | Estimate Bitcoin fees and model funding payments from settlement data | No | Yes | https://www.btcmox.com/api-documentation/#public-research-api |
 | CoinDesk | Bitcoin Price Index | No | Yes | https://www.coindesk.com/coindesk-api |
 | TronixRent | Free TRON Energy and Bandwidth quotes via GET /v1/dashboard; rental is paid | No | Yes | https://gist.github.com/info14fourteen-creator/27d132c7b6f4c32c5d26149ca6354be0 |
 
