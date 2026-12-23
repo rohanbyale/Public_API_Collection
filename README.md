@@ -159,6 +159,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | 500Toolbox | MCP server with 30 tools for HTTP, DNS, SSL, PDF, image and QR tasks | Key | Yes | https://www.500toolbox.com/api/mcp |
 | GimmeProxy | Find one recently checked public proxy by country and protocol | No | Yes | https://gimmeproxy.com/docs |
 | HTTPBin | Test HTTP requests and responses | No | Yes | https://httpbin.org/ |
+| LiMiT Public Content | Test multilingual retrieval with paired JSON records and Markdown pages | No | Yes | https://www.limit.ro/documentatie/api/ |
 | Mocky | Generate custom mock HTTP responses | No | Yes | https://designer.mocky.io/ |
 | ReqRes | Hosted REST API for testing front-ends | No | Yes | https://reqres.in/ |
 | Fake Store API | Fake e-commerce data for testing | No | Yes | https://fakestoreapi.com/ |
