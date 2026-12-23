@@ -283,6 +283,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | OCR.space | Free optical character recognition | Key (free) | Yes | https://ocr.space/ocrapi |
 | Revenue Scout MCP | Read saved social leads via MCP (2,000 one-time credits on Free) | Key | Yes | https://revenuescout.ai/product/agents |
 | This Person Does Not Exist | AI-generated human face images | No | Yes | https://thispersondoesnotexist.com/ |
+| URL to Markdown | Web pages, PDF, DOCX and PPTX links to Markdown; Apify free plan, no card | Key | Yes | https://apify.com/plainprobe/url-to-markdown |
 
 ## Music
 
