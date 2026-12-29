@@ -357,6 +357,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | Discord API | Bots, servers, and messaging | OAuth/Key | Yes | https://discord.com/developers/docs/intro |
 | Left Unsaid Site Information | Returns the app's public description and navigation links | No | Yes | [OpenAPI docs](https://leftunsaid.app/openapi.json) · [Website](https://leftunsaid.app/) |
 | Telegram Bot API | Build bots for Telegram | Key | Yes | https://core.telegram.org/bots/api |
+| Zumpo | Schedule social posts and receive webhooks for connected accounts | Key | Yes | https://docs.zumpo.io/quickstart |
 
 ## Sports
 
