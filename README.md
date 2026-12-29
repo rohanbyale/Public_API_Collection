@@ -249,6 +249,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | UK Government Data | UK public sector datasets | No | Yes | https://www.data.gov.uk/ |
 | World Bank | Global development and economic data | No | Yes | https://datahelpdesk.worldbank.org/knowledgebase/topics/125589 |
 | NASA Open APIs | Space imagery, asteroid data, and more | Key (free) | Yes | https://api.nasa.gov/ |
+| Korea Public Events | Korean public institution giveaway events, deadlines and guides | No | Yes | https://maldives7700-commits.github.io/openapi.json |
 
 ## Health
 
