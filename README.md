@@ -308,6 +308,7 @@ A curated, categorized list of **free public APIs** for learning, side projects,
 | New York Times | Articles, books, and movie reviews | Key | Yes | https://developer.nytimes.com/ |
 | Currents API | Latest news from around the world | Key | Yes | https://currentsapi.services/en |
 | ScrapingRabbit YouTube Transcript API | YouTube video transcripts with timestamps as JSON; 1,000 free credits | Key | Yes | https://scrapingrabbit.com/apis/youtube-transcript |
+| ShortsMonkey | Find YouTube videos with high views relative to channel size | Key | Yes | https://www.shortsmonkey.com/en/docs |
 
 ## Open Source & Dev Tools
 
